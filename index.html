@@ -1,11 +1,87 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projeto Fintech</title>
-</head>
-<body>
-
-</body>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>VIGIA | Carteira de proteção</title>
+        <link rel="stylesheet" href="css/tailwind.css">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <header class="border-b"><div class="shell flex items-center justify-between gap-4 py-5">
+            <a class="brand" href="#inicio">◈ VIGIA 
+                <small>Mobilidade & Finanças</small>
+            </a>
+            <span class="profile">Conta demonstrativa</span>
+        </div>
+    </header>
+        <div class="shell layout grid gap-6 md:grid-cols-[200px_1fr]"id="inicio">
+            <aside>
+                <nav aria-label="Navegação" class="flex flex-wrap gap-2 md:flex-col">
+                    <a href="#inicio">Início</a>
+                    <a class="active" href="#carteira" aria-current="page">Carteira</a>
+                    <a href="#reserva">Reserva</a>
+                    <a href="#movimentos">Movimentações</a>
+                </nav>
+            </aside>
+            <main class="min-w-0 grid gap-6" id="carteira">
+                <section>
+                    <p class="eyebrow">VISÃO FINANCEIRA</p>
+                    <h1>Carteira deproteção</h1>
+                    <p class="muted">Acompanhe seus recursos e planeje sua segurança financeira.</p></section>
+                <section class="balance rounded-2xl p-6">
+                    <p>Saldo disponível</p>
+                    <h2>R$ 4.850,00</h2>
+                    <p class="accent">↗ 12,5% neste mês</p>
+                </section>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <section class="panel rounded-xl p-5">
+                        <p class="muted">↓ Entradas</p>
+                        <h2 class="accent">R$ 2.400,00</h2>
+                    </section>
+                    <section class="panel rounded-xl p-5">
+                        <p class="muted">↑ Saídas</p>
+                        <h2 class="amber">R$ 850,00</h2>
+                    </section>
+                </div>
+                <section id="reserva" class="panel rounded-xl p-5 grid gap-3">
+                    <h2>Reserva de proteção</h2>
+                    <div class="flex justify-between gap-2">
+                        <span>R$ 6.500,00 de R$ 10.000,00</span>
+                        <strong class="accent">65%</strong>
+                    </div>
+                    <progress value="65" max="100" aria-label="Progresso da meta">65%</progress>
+                    <p class="muted">Meta de segurança financeira para sua mobilidade.</p>
+                </section>
+                <section id="movimentos" class="panel rounded-xl p-5">
+                    <h2>Últimas movimentações</h2>
+                    <ul class="transactions">
+                        <li class="flex items-center justify-between gap-3">
+                            <div>
+                                <strong>Aporte de proteção</strong>
+                                <small>09 de dezembro</small>
+                            </div>
+                            <span class="accent">+ R$ 500,00</span>
+                        </li>
+                        <li class="flex items-center justify-between gap-3">
+                            <div>
+                                <strong>Seguro de mobilidade</strong>
+                                <small>07 de dezembro</small>
+                            </div>
+                            <span class="amber">− R$ 149,90</span>
+                        </li>
+                        <li class="flex items-center justify-between gap-3">
+                            <div>
+                                <strong>Depósito na carteira</strong>
+                                <small>05 de dezembro</small>
+                            </div>
+                            <span class="accent">+ R$ 350,00</span>
+                        </li>
+                    </ul>
+                </section>
+                <footer class="muted">VIGIA · Projeto acadêmico FIAP · Dados
+                    fictícios</footer>
+            </main>
+        </div>
+    </body>
 </html>
